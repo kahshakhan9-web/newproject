@@ -8,4 +8,4 @@ if($con){
 else{
     echo"connection is not created";
 }
-?>
+?>  
